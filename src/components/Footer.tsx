@@ -100,7 +100,7 @@ const Footer = () => {
 
         <div className="mt-12 pt-8 border-t border-border/40 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-muted-foreground font-inter">
           <p>© 2024 {companyName}. All rights reserved.</p>
-          <p>Made with ❤️ by <span className="font-semibold"><a href="https://kartikeybaghel.netlify.app" target="_blank" rel="noopener noreferrer">Tech Science</a></span></p>
+          <p>Made with ❤️ by <span className="font-semibold"><a href="https://harendratyagi.netlify.app" target="_blank" rel="noopener noreferrer">Harendra Tyagi</a></span></p>
           <div className="flex gap-6">
             <Link to="/privacy-policy" className="hover:text-primary transition-colors">
               Privacy Policy
