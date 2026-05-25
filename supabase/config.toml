@@ -1,0 +1,46 @@
+project_id = "otxropvrhsphkacphehi"
+
+[functions.razorpay-order]
+verify_jwt = true
+
+[functions.verify-payment]
+verify_jwt = true
+
+[functions.shiprocket-create-order]
+verify_jwt = false
+
+[functions.shiprocket-track]
+verify_jwt = false
+
+[functions.shiprocket-return]
+verify_jwt = false
+
+[functions.shiprocket-cancel]
+verify_jwt = false
+
+[functions.shiprocket-serviceability]
+verify_jwt = false
+
+[functions.shiprocket-auth]
+verify_jwt = false
+
+[functions.phone-lookup]
+verify_jwt = true
+
+[functions.validate-coupon]
+verify_jwt = true
+
+[functions.get-user-emails]
+verify_jwt = true
+
+[functions.blitz-auth]
+verify_jwt = false
+
+[functions.blitz-create-order]
+verify_jwt = false
+
+[functions.blitz-track]
+verify_jwt = false
+
+[functions.blitz-cancel]
+verify_jwt = false
